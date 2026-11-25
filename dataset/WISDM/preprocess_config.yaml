@@ -1,0 +1,43 @@
+# WISDM Preprocessing Configuration
+# This file controls which activities and subjects are included
+# in the processed dataset. The Hydra training config
+# (conf/dataset/wisdm_dataset.yaml) must use matching class names.
+
+# ---- Subject Selection ----
+# Maximum number of subjects to include (sorted by ID).
+# Set to null or -1 to include all subjects.
+max_subjects: 30
+
+# ---- Activity Selection ----
+# Activities to include in preprocessing.
+# Labels will be assigned in the order listed here (0, 1, 2, ...).
+# The full WISDM set has 18 activities:
+#   walking, jogging, stairs, sitting, standing, typing, teeth,
+#   soup, chips, pasta, drinking, sandwich, kicking, catch,
+#   dribbling, writing, clapping, folding
+#
+# The subset below includes 10 diverse activities with a mix of:
+#   - Locomotion (walking, jogging, stairs)
+#   - Postures (sitting, standing)
+#   - Upper-body/hand (typing, clapping, folding)
+#   - Sports/dynamic (kicking, dribbling)
+activities:
+  - walking      # 0 — matches RWHAR/PAMAP2 "Walk"
+  - jogging      # 1 — matches RWHAR/PAMAP2 "Run"
+  - stairs       # 2 — matches RWHAR/PAMAP2 "ClimbUp/ClimbDn"
+  - sitting      # 3 — matches RWHAR/PAMAP2 "Sit"
+  - standing     # 4 — matches RWHAR/PAMAP2 "Stand"
+  - typing       # 5 — sedentary hand activity
+  - kicking      # 6 — dynamic lower body
+  - dribbling    # 7 — dynamic upper+lower body
+  - clapping     # 8 — repetitive upper body
+  - folding      # 9 — fine motor hand activity
+
+# ---- Signal Parameters ----
+target_rate: 50          # Used to size windows and strides in samples
+window_size_sec: 5.0     # seconds per window
+stride_sec: 2.0          # seconds between window starts
+
+# ---- Paths ----
+input_dir: "raw_acc_gyr"
+output_dir: "processed_acc_gyr"

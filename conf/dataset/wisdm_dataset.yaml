@@ -1,0 +1,10 @@
+# @package _global_
+# Dataset Configuration — WISDM
+# Classes must match the activities list in dataset/WISDM/preprocess_config.yaml
+data_dir: "dataset/WISDM/processed_acc_gyr"
+dataset_id: wisdm
+input_channels: [0, 1, 2, 3, 4, 5]
+num_workers: 0
+classes: ["walking", "jogging", "stairs", "sitting", "standing", "typing", "kicking", "dribbling", "clapping", "folding"]
+model:
+  nb_classes: 10

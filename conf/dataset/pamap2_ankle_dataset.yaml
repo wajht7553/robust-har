@@ -1,0 +1,8 @@
+# @package _global_
+# Dataset Configuration — PAMAP2 (Ankle Position)
+# Ankle position for cross-position experiments
+data_dir: "dataset/PAMAP2/processed_ankle"
+dataset_id: pamap2_ankle
+input_channels: [0, 1, 2, 3, 4, 5]
+num_workers: 0
+classes: ["Walk", "Run", "Sit", "Stand", "Lie", "ClimbUp", "ClimbDn", "Jump"]

@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the associated article."
+title: RobustHAR
+type: software
+license: MIT
+authors:
+  - name: RobustHAR contributors
+preferred-citation:
+  type: article
+  title: "Failure-Tolerant Activity Recognition for Energy Efficient Consumer Wearable Devices"
+  journal: IEEE Transactions on Consumer Electronics
+  year: 2026
+  doi: 10.1109/TCE.2026.3751816
+  authors:
+    - family-names: Ullah
+      given-names: Wajahat
+    - family-names: Ali
+      given-names: Shehzad
+    - family-names: Boubiche
+      given-names: Djallel Eddine
+    - family-names: Hijji
+      given-names: Mohammad
+    - family-names: Chehri
+      given-names: Abdellah
+    - family-names: Sajjad
+      given-names: Muhammad
+    - family-names: Muhammad
+      given-names: Khan
